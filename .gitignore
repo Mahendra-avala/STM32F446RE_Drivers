@@ -1,0 +1,16 @@
+# Build output directories
+Debug/
+Release/
+
+# Compiled object and dependency files
+*.o
+*.d
+
+# Executable and generated output files
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE temporary files
+*.launch.bak
